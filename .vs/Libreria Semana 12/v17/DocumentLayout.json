@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\USER\\Downloads\\Libreria Semana 12\\Libreria Semana 12\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{148DD5DD-9152-4D9B-8C7C-BCF1AC1B41FF}|Libreria Semana 12.csproj|c:\\users\\user\\downloads\\libreria semana 12\\libreria semana 12\\libreria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{148DD5DD-9152-4D9B-8C7C-BCF1AC1B41FF}|Libreria Semana 12.csproj|solutionrelative:libreria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{148DD5DD-9152-4D9B-8C7C-BCF1AC1B41FF}|Libreria Semana 12.csproj|c:\\users\\user\\downloads\\libreria semana 12\\libreria semana 12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{148DD5DD-9152-4D9B-8C7C-BCF1AC1B41FF}|Libreria Semana 12.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -19,12 +23,25 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Libreria.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\Libreria Semana 12\\Libreria Semana 12\\Libreria.cs",
+              "RelativeDocumentMoniker": "Libreria.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\Libreria Semana 12\\Libreria Semana 12\\Libreria.cs",
+              "RelativeToolTip": "Libreria.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAQwJkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T04:12:51.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\USER\\Downloads\\Libreria Semana 12\\Libreria Semana 12\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\USER\\Downloads\\Libreria Semana 12\\Libreria Semana 12\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBQAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-09T03:37:55.325Z",
               "EditorCaption": ""

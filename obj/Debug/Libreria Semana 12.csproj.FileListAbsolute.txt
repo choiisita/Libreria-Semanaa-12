@@ -5,3 +5,4 @@ C:\Users\USER\Downloads\Libreria Semana 12\Libreria Semana 12\obj\Debug\Libreria
 C:\Users\USER\Downloads\Libreria Semana 12\Libreria Semana 12\obj\Debug\Libreria Semana 12.csproj.CoreCompileInputs.cache
 C:\Users\USER\Downloads\Libreria Semana 12\Libreria Semana 12\obj\Debug\Libreria Semana 12.exe
 C:\Users\USER\Downloads\Libreria Semana 12\Libreria Semana 12\obj\Debug\Libreria Semana 12.pdb
+C:\Users\USER\Downloads\Libreria Semana 12\Libreria Semana 12\obj\Debug\Libreria Semana 12.exe.config
